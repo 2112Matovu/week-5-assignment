@@ -25,3 +25,15 @@ class Smartphone(Device):
 
     def device_info(self):
         return f"{self.brand} {self.model} | Storage: {self.__storage}GB | Battery: {self.__battery}mAh"
+
+
+phone1 = Smartphone("Samsung", "Galaxy S21", 128, 4000)
+phone2 = Smartphone("Apple", "iPhone 14", 256, 3500)
+
+print(phone1.device_info())
+print(phone2.device_info())
+
+phone1.set_storage(256)
+print(phone1.get_storage())   
+
+phone2.set_storage(-64) 
